@@ -21,7 +21,7 @@ Analysis of global video game sales using SQL, Python and Looker Studio.
 
 ## Dashboard
 
-🔗 [https://сюда-вставишь-ссылку-на-Looker-Studio](https://datastudio.google.com/reporting/76ae0834-ec84-4a56-84c2-cbef309f7048)
+🔗 https://datastudio.google.com/reporting/76ae0834-ec84-4a56-84c2-cbef309f7048
 
 ## Files
 
